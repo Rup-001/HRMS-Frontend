@@ -24,10 +24,7 @@ dist-ssr
 *.sw?
 node_modules/
 dist/
-.env
-.env.development
-.env.test
-.env.production
 *.log
 coverage/
 .vite/
+config.bat
