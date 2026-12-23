@@ -110,7 +110,7 @@ const router = createBrowserRouter([
       {
         path: '/employees',
         element: (
-          <ProtectedRoute allowedRoles={['Super Admin', 'Company Admin', 'HR Manager', , 'C-Level Executive']}>
+          <ProtectedRoute allowedRoles={['Super Admin', 'Company Admin', 'HR Manager', 'C-Level Executive']}>
             <EmployeeListPage />
           </ProtectedRoute>
         ),

@@ -12,14 +12,13 @@ const Dashboard = () => {
   useEffect(() => {
     const fetchDashboard = async () => {
       try {
+        const token = localStorage.getItem('token');
+        const headers = { Authorization: `Bearer ${token}` };
+
         // fetch both APIs in parallel
         const [empRes, statsRes] = await Promise.all([
-          fetch(`${import.meta.env.VITE_API_URL}/api/dashboard`, {
-            headers: { Authorization: `Bearer ${user?.token}` },
-          }),
-          fetch(`${import.meta.env.VITE_API_URL}/api/dashboard/dashboard-stats`, {
-            headers: { Authorization: `Bearer ${user?.token}` },
-          }),
+          fetch(`${import.meta.env.VITE_API_URL}/api/dashboard`, { headers }),
+          fetch(`${import.meta.env.VITE_API_URL}/api/dashboard/dashboard-stats`, { headers }),
         ]);
 
         const empData = await empRes.json();

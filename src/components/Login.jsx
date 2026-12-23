@@ -85,9 +85,6 @@ const Login = () => {
           <ArrowLeft className="back-icon" />
           Back to Home
         </Link>
-        <div className="logo-container">
-          <img src="/Kloud Technologies Logo.png" alt="Alawaf HRMS Logo" className="login-logo" />
-        </div>
         <h2 className="login-title">Login to HRMS</h2>
         <form onSubmit={handleSubmit} className="login-form">
           <div className="input-group">
